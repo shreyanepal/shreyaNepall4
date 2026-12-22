@@ -20,7 +20,7 @@ I'm a Computing student at The British College, Nepal, interested in learning pr
 - C++
 - HTML
 - Computer network
-- 
+  
 
 ## My Goal
 

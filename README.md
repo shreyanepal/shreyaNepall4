@@ -21,6 +21,7 @@ I'm a Computing student at The British College, Nepal, interested in learning pr
 - C++
 - HTML
 - Computer system and network
+- full stack development
   
   
 

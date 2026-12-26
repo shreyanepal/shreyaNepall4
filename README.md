@@ -10,7 +10,8 @@ I'm a Computing student at The British College, Nepal, interested in learning pr
 - 🎓 Studying Computing at The British College, Nepal.
 - 💻 Currently learning Python and programming fundamentals and linux 
 - 🌱 Exploring web development 
-- 🚀 Interested in learning new languages like java, c ,java scripts 
+- 🚀 Interested in learning new languages like java, c ,java scripts
+  
 
 ## Skills I'm Learning
 
@@ -19,7 +20,8 @@ I'm a Computing student at The British College, Nepal, interested in learning pr
 - Git and GitHub
 - C++
 - HTML
-- Computer network
+- Computer system and network
+  
   
 
 ## My Goal
